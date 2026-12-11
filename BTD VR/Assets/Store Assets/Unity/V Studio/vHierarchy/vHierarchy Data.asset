@@ -19,3 +19,4 @@ MonoBehaviour:
   bookmarkedScenePaths:
   - Assets/Mine/Scenes/VR Game.unity
   - Assets/Store Assets/Unity/miaumori/StylizedCrossbow.unity
+  - Assets/Scenes/SampleScene.unity
