@@ -19,6 +19,9 @@ MonoBehaviour:
     - a436aacf99209af4fb7616b953a10a78
     - 71b66373230ccbb4a82a8911797325d7
     - 957267dcc3051bd4bb65c307d8c8075b
+    - 07765be86691f734b97bd581ce80f1e2
+    - fa73a56f05eacd44b906aa6d5adc81c2
+    - f10f01db4358dd347b764824d03eb3fd
     values:
     - iconNameOrGuid: 
       colorIndex: 3
@@ -32,12 +35,24 @@ MonoBehaviour:
       colorIndex: 2
       isIconRecursive: 0
       isColorRecursive: 1
-    - iconNameOrGuid: 
+    - iconNameOrGuid: Prefab Icon
       colorIndex: 6
-      isIconRecursive: 0
+      isIconRecursive: 1
       isColorRecursive: 1
     - iconNameOrGuid: 
       colorIndex: 5
+      isIconRecursive: 0
+      isColorRecursive: 1
+    - iconNameOrGuid: AudioClip Icon
+      colorIndex: 2
+      isIconRecursive: 1
+      isColorRecursive: 1
+    - iconNameOrGuid: 
+      colorIndex: 4
+      isIconRecursive: 0
+      isColorRecursive: 1
+    - iconNameOrGuid: 
+      colorIndex: 7
       isIconRecursive: 0
       isColorRecursive: 1
   bookmarks: []

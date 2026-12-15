@@ -13,6 +13,8 @@ public class VRGun : MonoBehaviour
     private Vector3 initPos;
     private Quaternion initRot;
 
+    private AudioSource sfxSource;
+
     public void FireWeapon()
     {
         GameObject bullet = Instantiate(bulletPrefab, muzzlePoint.position, muzzlePoint.rotation);
@@ -20,6 +22,8 @@ public class VRGun : MonoBehaviour
         Rigidbody rb = bullet.GetComponent<Rigidbody>();
         if (rb != null )
             rb.linearVelocity = muzzlePoint.forward * bulletSpeed;
+
+        sfxSource.PlayOneShot(AudioManager.instance.Shots[Random.Range(0, AudioManager.instance.Shots.Length)]);
 
         Destroy(bullet, destroyDelay);
     }
@@ -29,6 +33,8 @@ public class VRGun : MonoBehaviour
         initPos = transform.position;
         initRot = transform.rotation;
         player = GameObject.FindWithTag("Player").transform;
+
+        sfxSource = gameObject.AddComponent<AudioSource>();
     }
 
     private void Update()
